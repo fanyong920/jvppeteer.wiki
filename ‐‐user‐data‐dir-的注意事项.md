@@ -1,0 +1,1 @@
+如果指定 --user-data-dir 参数，那么指定的 user-data-dir 文件夹，同一时刻只能一个浏览器在用，如果同时打开多个浏览器，都是同一个 user-data-dir，是会报错的。
