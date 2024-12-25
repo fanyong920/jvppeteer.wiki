@@ -1,0 +1,1 @@
+如果运行 Chrome 不指定 user-data-dir,那么 Jvppeteer 会创建一个临时的 user-data-dir,文件夹前缀是 ivppeteer_dev_chrome_profile-，浏览器在关闭的时候，会有一个删除临时的 user-data-dir 动作，但是程序删除得不彻底，大概是因为 user-data-dir 下的文件句柄还没被 Chrome 释放。
